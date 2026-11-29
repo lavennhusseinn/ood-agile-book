@@ -7,7 +7,7 @@ Author: Dr. Polla Abdulhamid Fattah
 This repository is the complete Hugo website and reader for the *Object Oriented Development and Agile Practices* textbook and companion.
 
 ```text
-FrontEndBook/
+OOP-Agile-Book/
 ├── content/
 │   ├── book/         # Chapter and appendix manuscript (/book)
 │   ├── companion/    # Code, explanations, and lab solutions (/companion)
